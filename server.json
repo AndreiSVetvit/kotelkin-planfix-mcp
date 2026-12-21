@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AndreiSVetvit/kotelkin-planfix-mcp",
+  "title": "Kotelkin Planfix MCP",
+  "description": "Community server for Planfix: tasks, comments, checklists, projects, directories. 58 tools.",
+  "version": "0.1.3",
+  "websiteUrl": "https://1planfix.ru/mcp/kotelkin-planfix-mcp.html",
+  "repository": {
+    "url": "https://github.com/AndreiSVetvit/kotelkin-planfix-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/download/v0.1.3/kotelkin-planfix-mcp-0.1.3.mcpb",
+      "fileSha256": "6b67cd14e71402c9209fe7f4e5d95719a75b2c9586cc845cc5a8895c3b73141f",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PLANFIX_BASE_URL",
+          "description": "Planfix REST API address, e.g. https://your-company.planfix.com/rest",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "PLANFIX_TOKEN",
+          "description": "Planfix API token",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
