@@ -238,6 +238,14 @@ PLANFIX_LIVE_QA_CONFIG_WRITES=1 planfix-mcp-live-qa-extended
 - [Security Policy](SECURITY.md)
 - [Contributing](CONTRIBUTING.md)
 
+## Автор
+
+Андрей Котелкин — бизнес-аналитик и интегратор ПланФикс, автор канала [«Обзор ПланФикс»](https://www.youtube.com/@planfix8958).
+
+- [Сайт 1planfix.ru](https://1planfix.ru/): услуги по внедрению, настройке и интеграциям ПланФикс.
+- [Официальный MCP Planfix и чем он отличается от этого проекта](https://1planfix.ru/mcp/index.html).
+- [Интеграции и API ПланФикс](https://1planfix.ru/services/integracii-api-planfix.html): если нужен разбор обмена данными для вашей задачи.
+
 ## Статус
 
 Версия пакета и документации — `v0.1.3`; этот maintenance-релиз продолжает опубликованный baseline `v0.1.2`. См. [релизы и release notes](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) и [roadmap](ROADMAP.md).

@@ -284,6 +284,14 @@ Example write:
 }
 ```
 
+## Author
+
+Andrei Kotelkin, business analyst and Planfix integrator, author of the YouTube channel [«Обзор ПланФикс»](https://www.youtube.com/@planfix8958) (in Russian).
+
+- [1planfix.ru](https://1planfix.ru/): Planfix implementation, configuration and API integration services (in Russian).
+- [Official Planfix MCP compared with this project](https://1planfix.ru/mcp/index.html).
+- [This project on 1planfix.ru: verified scenarios of v0.1.3](https://1planfix.ru/mcp/kotelkin-planfix-mcp.html).
+
 ## Project Status
 
 Package/documentation version: `v0.1.3`, building on the published `v0.1.2` baseline. See [releases and release notes](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) and the [Q4 roadmap](ROADMAP.md).
