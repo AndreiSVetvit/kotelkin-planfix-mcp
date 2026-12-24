@@ -61,6 +61,7 @@ python -m pip install -e ".[dev]"
 Минимальный вариант - переменные окружения:
 
 ```bash
+# Аккаунт на planfix.ru: https://your-company.planfix.ru/rest
 PLANFIX_BASE_URL=https://your-company.planfix.com/rest
 PLANFIX_TOKEN=your_token_here
 ```
