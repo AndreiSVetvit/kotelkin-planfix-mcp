@@ -61,6 +61,7 @@ In PowerShell without activation, use ` .\.venv\Scripts\python.exe -m pip instal
 Set environment variables:
 
 ```bash
+# Account on planfix.ru: https://your-company.planfix.ru/rest
 PLANFIX_BASE_URL=https://your-company.planfix.com/rest
 PLANFIX_TOKEN=your_token_here
 ```

@@ -32,7 +32,8 @@ MCP-сервер для работы с Planfix REST API.
 
 Официальные источники Planfix REST API:
 
-- https://planfix.com/ru/help/REST_API
+- https://planfix.ru/help/REST_API (для planfix.ru)
+- https://planfix.com/ru/help/REST_API (для planfix.com)
 - https://help.planfix.com/restapidocs/
 - https://help.planfix.com/restapidocs/swagger.json
 
@@ -68,6 +69,7 @@ python -m pip install -e ".[dev]"
 Минимальные переменные окружения:
 
 ```bash
+# Аккаунт на planfix.ru: https://your-company.planfix.ru/rest
 PLANFIX_BASE_URL=https://your-company.planfix.com/rest
 PLANFIX_TOKEN=your_token_here
 ```

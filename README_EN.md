@@ -36,7 +36,7 @@ This documentation describes package version `v0.1.3`, built on the published [`
 
 - Python 3.12+
 - A Planfix account with REST API access
-- `PLANFIX_BASE_URL`, for example `https://your-company.planfix.com/rest`
+- `PLANFIX_BASE_URL`: your account domain plus `/rest`. Use `https://your-company.planfix.com/rest` for an account on planfix.com, `https://your-company.planfix.ru/rest` for one on planfix.ru
 - `PLANFIX_TOKEN`
 
 Planfix REST API references:
@@ -77,6 +77,7 @@ In PowerShell without activation, use ` .\.venv\Scripts\python.exe -m pip instal
 Set required environment variables:
 
 ```bash
+# Account on planfix.ru: https://your-company.planfix.ru/rest
 PLANFIX_BASE_URL=https://your-company.planfix.com/rest
 PLANFIX_TOKEN=your_token_here
 ```
