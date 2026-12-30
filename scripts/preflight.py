@@ -1,10 +1,12 @@
 from __future__ import annotations
 
+import argparse
 import asyncio
 import os
 import sys
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 if str(ROOT_DIR) not in sys.path:
@@ -67,7 +69,42 @@ def _print_workspace_summary(payload: dict[str, Any]) -> None:
     print(f"[OK] Workspace endpoint responded, detected list size: {len(items)}")
 
 
+def _check_offline() -> int:
+    try:
+        settings = Settings.from_env()
+    except ValueError as exc:
+        # Configuration errors can contain raw environment values or keyring details.
+        name = next((key for key in (
+            "PLANFIX_BASE_URL", "PLANFIX_TOKEN", "PLANFIX_TIMEOUT_SEC",
+            "PLANFIX_RETRY_MAX", "PLANFIX_MIN_REQUEST_INTERVAL_SEC",
+            "PLANFIX_STATUS_CHANGE_DELAY_SEC", "PLANFIX_SILENT_DEFAULT",
+        ) if key in str(exc)), None)
+        print(f"[FAIL] Check {name or 'configuration'} in the environment or OS keyring.")
+        return 2
+
+    url = settings.base_url
+    try:
+        parts = urlsplit(url)
+        valid = (
+            parts.scheme == "https" and parts.hostname and parts.username is None
+            and parts.port != 0 and parts.path == "/rest"
+            and not any(c.isspace() or c in "?#\\" for c in url)
+        )
+    except ValueError:
+        valid = False
+    if not valid:
+        print("[FAIL] Expected PLANFIX_BASE_URL like https://your-company.planfix.ru/rest")
+        return 2
+
+    print("[PASS] REST URL format and local settings checked. Token present, access unverified.")
+    return 0
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Check Planfix setup. Default mode contacts Planfix.")
+    parser.add_argument("--offline", action="store_true", help="Check local settings without contacting Planfix")
+    if parser.parse_args().offline:
+        raise SystemExit(_check_offline())
     raise SystemExit(asyncio.run(_run_preflight()))
 
 

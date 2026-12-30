@@ -9,7 +9,9 @@ Kotelkin Planfix MCP - локальный MCP-сервер для Planfix. Он 
 Это не публичный web-сервис. Токен не хранится в репозитории.
 Требования: Python 3.12+ и аккаунт Planfix с доступом к REST API.
 
-Руководство описывает версию пакета `v0.1.3`, основанную на опубликованном baseline [`v0.1.2`](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.2). Актуальный опубликованный tag см. на странице [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases).
+Руководство описывает версию пакета `v0.1.4`, основанную на опубликованном baseline [`v0.1.3`](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.3). Актуальный опубликованный tag см. на странице [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases).
+
+Перед проверкой доступа проверьте локальные настройки командой `planfix-mcp-preflight --offline`.
 
 ## Что Можно Делать
 

@@ -6,7 +6,7 @@ MCP-сервер для работы с Planfix REST API.
 
 Проект подключает Planfix к MCP-клиентам через STDIO transport. После настройки токена MCP-клиент может создавать и читать задачи, обновлять сроки и статусы, работать с комментариями, чеклистами, проектами, справочниками, процессами, объектами, кастомными полями и DataTags.
 
-Эта версия документации описывает пакет `v0.1.3`, основанный на опубликованном baseline [`v0.1.2`](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.2); [страница Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) показывает актуальный опубликованный tag. Это локальный MCP-сервер по STDIO, не hosted-сервис.
+Эта версия документации описывает пакет `v0.1.4`, основанный на опубликованном baseline [`v0.1.3`](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.3); [страница Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) показывает актуальный опубликованный tag. Это локальный MCP-сервер по STDIO, не hosted-сервис.
 
 ## Что Это Даёт
 
@@ -133,6 +133,12 @@ codex mcp list
 }
 ```
 
+## Как проверить настройки до подключения
+
+После настройки запустите `planfix-mcp-preflight --offline`. Команда проверит локальные параметры и наличие токена без запросов к ПланФикс. Сам токен на экран не выводится. Если проверка укажет на `PLANFIX_BASE_URL`, убедитесь, что адрес начинается с `https://` и заканчивается на `/rest`. Для проверки прав доступа запустите обычный preflight.
+
+[Как проверить поручение в ПланФикс на примере одной задачи — разбор на 1planfix.ru](https://1planfix.ru/mcp/kotelkin-planfix-mcp.html).
+
 ## Быстрая Проверка
 
 Проверка регистрации инструментов без вызова Planfix:
@@ -210,9 +216,11 @@ PLANFIX_LIVE_QA_CONFIG_WRITES=1 planfix-mcp-live-qa-extended
 - [Чеклист перед публикацией](docs/PUBLIC_RELEASE_CHECKLIST_RU.md)
 - [Planfix REST Docs Alignment](DOCS_ALIGNMENT.md)
 
+[Внедрение и настройка ПланФикс](https://1planfix.ru/) · [Сравнение с официальным MCP](https://1planfix.ru/mcp/index.html)
+
 ## Статус
 
-Версия пакета и документации — `v0.1.3`; этот maintenance-релиз продолжает опубликованный baseline `v0.1.2`. См. [релизы и release notes](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) и [roadmap](ROADMAP.md).
+Версия пакета и документации — `v0.1.4`; этот maintenance-релиз продолжает опубликованный baseline `v0.1.3`. См. [релизы и release notes](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) и [roadmap](ROADMAP.md).
 
 ## Лицензия
 

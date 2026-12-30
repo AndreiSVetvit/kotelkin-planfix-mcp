@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kotelkin-planfix-mcp"
-version = "0.1.3"
+version = "0.1.4"
 description = "MCP server for Planfix REST API over STDIO"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -32,6 +32,7 @@ dev = [
 ]
 
 [project.urls]
+Homepage = "https://1planfix.ru/mcp/kotelkin-planfix-mcp.html"
 Repository = "https://github.com/AndreiSVetvit/kotelkin-planfix-mcp"
 Issues = "https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/issues"
 
