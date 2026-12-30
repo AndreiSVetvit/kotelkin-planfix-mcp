@@ -6,7 +6,7 @@ MCP server for Planfix REST API.
 
 This project exposes Planfix task, comment, datatag, checklist, project, directory, process, object, and custom-field operations as Model Context Protocol tools over STDIO transport.
 
-This documentation describes package version `v0.1.3`, built on the published [`v0.1.2` baseline](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.2); [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) shows the current published tag. This is a local MCP server over STDIO, not a hosted service. It currently registers 58 tools.
+This documentation describes package version `v0.1.4`, built on the published [`v0.1.3` baseline](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.3); [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) shows the current published tag. This is a local MCP server over STDIO, not a hosted service. It currently registers 58 tools.
 
 ## Documentation
 
@@ -185,6 +185,12 @@ Package build check:
 python -m pip wheel . --no-deps -w dist
 ```
 
+## Check settings before connecting
+
+Run `planfix-mcp-preflight --offline` after configuration. It checks local settings and expects an HTTPS account URL ending in `/rest`. It never contacts Planfix or prints the token. A pass confirms that a token is present. Run the regular preflight to test access.
+
+[See how to verify a task in Planfix on 1planfix.ru](https://1planfix.ru/mcp/kotelkin-planfix-mcp.html) (in Russian).
+
 ## Live Preflight
 
 Use this only when real credentials are configured:
@@ -290,11 +296,10 @@ Andrei Kotelkin, business analyst and Planfix integrator, author of the YouTube 
 
 - [1planfix.ru](https://1planfix.ru/): Planfix implementation, configuration and API integration services (in Russian).
 - [Official Planfix MCP compared with this project](https://1planfix.ru/mcp/index.html).
-- [This project on 1planfix.ru: verified scenarios of v0.1.3](https://1planfix.ru/mcp/kotelkin-planfix-mcp.html).
 
 ## Project Status
 
-Package/documentation version: `v0.1.3`, building on the published `v0.1.2` baseline. See [releases and release notes](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) and the [Q4 roadmap](ROADMAP.md).
+Package/documentation version: `v0.1.4`, building on the published `v0.1.3` baseline. See [releases and release notes](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) and the [Q4 roadmap](ROADMAP.md).
 
 ## License
 

@@ -1,6 +1,6 @@
 # Public Release Checklist
 
-This `v0.1.3` maintenance checklist builds on the published [`v0.1.2` baseline](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.2). See [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) for the current published tag. Maintainer review and green GitHub CI are required before merge and publication.
+This `v0.1.4` maintenance checklist builds on the published [`v0.1.3` baseline](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.3). See [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) for the current published tag. Maintainer review and green GitHub CI are required before merge and publication.
 
 ## Local checks
 
@@ -34,13 +34,13 @@ PYTHON=.venv/bin/python
 git diff --check
 ```
 
-Swagger check needs network access. Smoke must report 58 registered tools and does not call Planfix. With existing credentials, optional `planfix-mcp-preflight` is read-only by default (`GET /ping` and `GET /workspace/list`). Live QA is outside this docs-only `v0.1.3` scope; any later live run needs an explicitly selected disposable or low-risk test account because its runners write test data.
+Swagger check needs network access. Smoke must report 58 registered tools and does not call Planfix. With existing credentials, optional `planfix-mcp-preflight` is read-only by default (`GET /ping` and `GET /workspace/list`). Live QA is outside this локальной проверки `v0.1.4` scope; any later live run needs an explicitly selected disposable or low-risk test account because its runners write test data.
 
 On Windows without activation, run optional preflight as ` .\.venv\Scripts\planfix-mcp-preflight.exe `; on macOS/Linux use `.venv/bin/planfix-mcp-preflight`.
 
 ## Before publishing
 
-- [ ] English/Russian README, guides, roadmap, and this checklist agree about the `v0.1.2` baseline and current `v0.1.3` scope.
+- [ ] English/Russian README, guides, roadmap, and this checklist agree about the `v0.1.3` baseline and current `v0.1.4` scope.
 - [ ] Confirm no private/local operational files, account state, credentials, or real tokens are included; the project remains Alpha, not production-ready.
 - [ ] Review all secret-scan matches; only placeholders may appear in tracked files:
 
@@ -48,5 +48,7 @@ On Windows without activation, run optional preflight as ` .\.venv\Scripts\planf
 rg --hidden --glob '!.git/**' --glob '!*.pyc' "PLANFIX_TOKEN|Authorization: Bearer|[0-9a-fA-F]{32}" .
 ```
 
-- [ ] Maintainer review and GitHub CI green before merge; publish `v0.1.3` only after the approved merge.
+- [ ] Maintainer review and GitHub CI green before merge; publish `v0.1.4` only after the approved merge.
 - [ ] Keep the existing 58-tool contract; do not start a later `[NEXT]` issue automatically.
+
+- [ ] Test `planfix-mcp-preflight --offline` with a dummy token. Keep server.json pinned until the new MCPB and checksum are available.

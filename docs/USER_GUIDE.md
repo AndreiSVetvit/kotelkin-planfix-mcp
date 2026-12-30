@@ -9,7 +9,9 @@ Kotelkin Planfix MCP is a local MCP server for Planfix. It runs on your machine,
 It does not run a public web service. It does not store your token in the repository.
 Requirements: Python 3.12+ and a Planfix account with REST API access.
 
-This guide describes package version `v0.1.3`, building on the published [`v0.1.2` baseline](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.2). See [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) for the current published tag.
+This guide describes package version `v0.1.4`, building on the published [`v0.1.3` baseline](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases/tag/v0.1.3). See [Releases](https://github.com/AndreiSVetvit/kotelkin-planfix-mcp/releases) for the current published tag.
+
+Check settings locally with `planfix-mcp-preflight --offline` before testing access.
 
 ## What You Can Do
 

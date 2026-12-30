@@ -1,5 +1,9 @@
 # Roadmap
 
+## v0.1.4 candidate
+
+- Diagnose setup locally before the first Planfix request. Preserve all 58 MCP tools.
+
 ## Q4 2026 product sequence
 
 ### v0.1.3 maintenance (#3)
