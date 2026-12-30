@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.1.4 (candidate)
+## v0.1.4 (2026-12-30)
 
 - Check local settings with `planfix-mcp-preflight --offline` before connecting to Planfix. The default preflight still tests access online.
 - Link the package homepage and Russian setup guide to the task walkthrough on [1planfix.ru](https://1planfix.ru/mcp/kotelkin-planfix-mcp.html).
